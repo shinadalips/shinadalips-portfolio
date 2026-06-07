@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shinad Ali P.S | Junior Accountant & Finance Specialist</title>
+  <meta name="description" content="Portfolio of Shinad Ali P.S, a detail-oriented Junior Accountant specializing in bookkeeping, VAT compliance, Tally ERP, Zoho Books, and SAP FICO.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="nebula-overlay"></div>
+
+  <!-- Gravity Control Widget -->
+  <div class="gravity-console" id="gravityConsole">
+    <div class="console-header">
+      <div class="glow-dot pulse"></div>
+      <span class="console-title">GRAVITY STABILIZER</span>
+    </div>
+    <div class="console-body">
+      <div class="gauge-container">
+        <div class="gauge-bar" id="gaugeBar"></div>
+        <div class="gauge-value" id="gaugeValue">0.0G (ZERO-G)</div>
+      </div>
+      <div class="console-actions">
+        <button class="console-btn active" id="btnZeroG" title="Enable zero-gravity drifting animations">
+          <i class="fa-solid fa-feather-pointed"></i> Zero-G
+        </button>
+        <button class="console-btn" id="btnEarthG" title="Anchor elements to grid">
+          <i class="fa-solid fa-earth-americas"></i> Standard-G
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-infinity"></i></span>
+        <span class="logo-text">SHINAD<span class="accent">.</span>ALI</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" title="Toggle Light/Dark Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="cv.pdf" class="btn btn-secondary nav-cv-btn" download="Shinad_Ali_PS_CV.pdf">
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+      </div>
+
+      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="content-wrapper">
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-decorations">
+        <div class="orbital-ring ring-1 parallax-item" style="--parallax-speed: -0.06;"></div>
+        <div class="orbital-ring ring-2 parallax-item" style="--parallax-speed: 0.04;"></div>
+        <div class="cosmic-dust particle-1 parallax-item" style="--parallax-speed: 0.08;"></div>
+        <div class="cosmic-dust particle-2 parallax-item" style="--parallax-speed: -0.05;"></div>
+      </div>
+      
+      <div class="hero-content">
+        <div class="badge-container float-item parallax-item" style="--float-delay: 0s; --parallax-speed: 0.02;">
+          <span class="hero-badge"><i class="fa-solid fa-shield-halved"></i> ADFM Certified Accountant</span>
+        </div>
+        
+        <h1 class="hero-title float-item parallax-item" style="--float-delay: 0.2s; --parallax-speed: 0.03;">
+          SHINAD ALI P.S
+        </h1>
+        
+        <h2 class="hero-subtitle float-item parallax-item" style="--float-delay: 0.4s; --parallax-speed: 0.01;">
+          Junior Accountant & <span class="neon-gradient">Finance Operations Specialist</span>
+        </h2>
+        
+        <p class="hero-tagline float-item parallax-item" style="--float-delay: 0.6s; --parallax-speed: 0.015;">
+          Balancing equations, managing assets, and optimizing financial processes in a zero-gravity environment. Expert in Tally, SAP, Zoho Books, and advanced financial modeling.
+        </p>
+        
+        <div class="hero-cta float-item parallax-item" style="--float-delay: 0.8s; --parallax-speed: 0.025;">
+          <a href="#experience" class="btn btn-primary">
+            Explore Experience <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="cv.pdf" class="btn btn-outline" download="Shinad_Ali_PS_CV.pdf">
+            Get Downloadable CV <i class="fa-solid fa-file-pdf"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Board -->
+      <div class="metrics-grid float-item" style="--float-delay: 1s;">
+        <div class="metric-card glass-panel">
+          <div class="metric-icon"><i class="fa-solid fa-receipt"></i></div>
+          <div class="metric-details">
+            <span class="metric-num">Tally Prime</span>
+            <span class="metric-label">Daily Bookkeeping</span>
+          </div>
+        </div>
+        <div class="metric-card glass-panel verify-card">
+          <div class="success-spinner-container">
+            <svg class="success-svg" viewBox="0 0 52 52">
+              <circle class="success-circle" cx="26" cy="26" r="22" fill="none" />
+              <path class="success-check" fill="none" d="M16 27.2l6 6 15-15" />
+            </svg>
+          </div>
+          <div class="metric-details">
+            <span class="metric-num">VAT & GST Filed</span>
+            <span class="metric-label">Compliance Verified</span>
+          </div>
+        </div>
+        <div class="metric-card glass-panel">
+          <div class="metric-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <div class="metric-details">
+            <span class="metric-num">SAP FICO</span>
+            <span class="metric-label">Ledger Management</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section scroll-reveal" id="about">
+      <div class="section-header">
+        <h2 class="section-title">01 // PROFESSIONAL METRICS</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main glass-panel float-item" style="--float-delay: 0.2s;">
+          <div class="panel-accent"></div>
+          <h3 class="panel-title">Mission Briefing</h3>
+          <p class="about-text">
+            Detail-oriented **Junior Accountant** with hands-on experience in bookkeeping, financial reporting, bank reconciliation, accounts payable & receivable, and VAT compliance. Proficient in Tally ERP, Zoho Books, SAP FICO, and MS Excel. 
+          </p>
+          <p class="about-text">
+            Skilled in maintaining accurate books of accounts, preparing financial statements, tracking transactions, and supporting day-to-day accounting operations while ensuring compliance with accounting standards and deadlines.
+          </p>
+          <div class="traits-container">
+            <span class="trait-tag"><i class="fa-solid fa-circle-check"></i> Detail-Oriented</span>
+            <span class="trait-tag"><i class="fa-solid fa-chart-line"></i> Analytical Mind</span>
+            <span class="trait-tag"><i class="fa-solid fa-calendar-check"></i> Deadline Driven</span>
+            <span class="trait-tag"><i class="fa-solid fa-shield-virus"></i> Strict Compliance</span>
+          </div>
+        </div>
+
+        <div class="about-sidebar">
+          <div class="info-card glass-panel float-item" style="--float-delay: 0.4s;">
+            <h4 class="info-title">Status Report</h4>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Coordinates:</span>
+                <span class="info-val">Kannur, Kerala</span>
+              </li>
+              <li>
+                <span class="info-label">Qualifications:</span>
+                <span class="info-val">BBA, ADFM Certified</span>
+              </li>
+              <li>
+                <span class="info-label">Active Languages:</span>
+                <span class="info-val">English, Malayalam, Hindi</span>
+              </li>
+              <li>
+                <span class="info-label">Availability:</span>
+                <span class="info-val neon-green">Ready for Deployment</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="download-large-card glass-panel float-item" style="--float-delay: 0.6s;">
+            <div class="cv-icon-container">
+              <i class="fa-regular fa-file-pdf"></i>
+            </div>
+            <div class="cv-download-details">
+              <h4>Official Resume.pdf</h4>
+              <p>Fully compliant with ATS scanners and verified for accuracy.</p>
+              <a href="cv.pdf" class="btn btn-primary btn-full-width" download="Shinad_Ali_PS_CV.pdf">
+                Download PDF <i class="fa-solid fa-download"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section scroll-reveal" id="skills">
+      <div class="section-header">
+        <h2 class="section-title">02 // SYSTEMS & ALGORITHMS</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-intro">
+        <p>Advanced mastery of financial packages, general ledger algorithms, and auditing interfaces. Hover to activate 3D orientation.</p>
+      </div>
+
+      <div class="skills-container">
+        <!-- Software Matrix -->
+        <h3 class="sub-section-title"><i class="fa-solid fa-cubes"></i> Core Software Matrix</h3>
+        <div class="software-grid">
+          <div class="software-card glass-panel float-item" style="--float-delay: 0.1s;">
+            <div class="card-glow" style="--glow-color: #6366f1;"></div>
+            <div class="software-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h4 class="software-name">Tally Prime / ERP</h4>
+            <p class="software-desc">Daily bookkeeping, voucher entries, invoice processing, and statement generation.</p>
+          </div>
+          
+          <div class="software-card glass-panel float-item" style="--float-delay: 0.2s;">
+            <div class="card-glow" style="--glow-color: #06b6d4;"></div>
+            <div class="software-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h4 class="software-name">SAP FICO</h4>
+            <p class="software-desc">Ledger configuration, invoice verification, journal bookings, and expense recording.</p>
+          </div>
+          
+          <div class="software-card glass-panel float-item" style="--float-delay: 0.3s;">
+            <div class="card-glow" style="--glow-color: #a855f7;"></div>
+            <div class="software-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h4 class="software-name">Zoho Books</h4>
+            <p class="software-desc">Cloud accounting setup, accounts reconciliation, customer billing, and bank feeds sync.</p>
+          </div>
+          
+          <div class="software-card glass-panel float-item" style="--float-delay: 0.4s;">
+            <div class="card-glow" style="--glow-color: #3b82f6;"></div>
+            <div class="software-icon"><i class="fa-solid fa-cash-register"></i></div>
+            <h4 class="software-name">QuickBooks</h4>
+            <p class="software-desc">Small to medium business ledger management, transaction tracking, and accounts reporting.</p>
+          </div>
+
+          <div class="software-card glass-panel float-item" style="--float-delay: 0.5s;">
+            <div class="card-glow" style="--glow-color: #f59e0b;"></div>
+            <div class="software-icon"><i class="fa-solid fa-calculator"></i></div>
+            <h4 class="software-name">Sage 50</h4>
+            <p class="software-desc">Audit trail monitoring, inventory tracking, payroll ledger adjustment, and asset control.</p>
+          </div>
+
+          <div class="software-card glass-panel float-item" style="--float-delay: 0.6s;">
+            <div class="card-glow" style="--glow-color: #10b981;"></div>
+            <div class="software-icon"><i class="fa-solid fa-chart-pie"></i></div>
+            <h4 class="software-name">MS Excel & Power BI</h4>
+            <p class="software-desc">Financial modeling, Pivot tables, VLOOKUP/XLOOKUP, and interactive dashboards.</p>
+          </div>
+        </div>
+
+        <!-- Practical Knowledge Sectors -->
+        <h3 class="sub-section-title" style="margin-top: 4rem;"><i class="fa-solid fa-brain"></i> Functional Competencies</h3>
+        <div class="functional-skills-grid">
+          <div class="func-skill-card glass-panel">
+            <span class="func-skill-title">Financial Accounting</span>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 92%;"></div>
+            </div>
+          </div>
+          <div class="func-skill-card glass-panel">
+            <span class="func-skill-title">GST & VAT Filing</span>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 88%;"></div>
+            </div>
+          </div>
+          <div class="func-skill-card glass-panel">
+            <span class="func-skill-title">Bank Reconciliation</span>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 95%;"></div>
+            </div>
+          </div>
+          <div class="func-skill-card glass-panel">
+            <span class="func-skill-title">Accounts Payable & Receivable</span>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="func-skill-card glass-panel">
+            <span class="func-skill-title">Audit Support & Compliance</span>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 85%;"></div>
+            </div>
+          </div>
+          <div class="func-skill-card glass-panel">
+            <span class="func-skill-title">Cash Flow Monitoring</span>
+            <div class="progress-container">
+              <div class="progress-bar" style="width: 87%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="experience-section scroll-reveal" id="experience">
+      <div class="section-header">
+        <h2 class="section-title">03 // ORBITAL EXPERIENCE TIMELINE</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline-container">
+        <!-- Orbit tracker track line -->
+        <div class="timeline-track">
+          <div class="timeline-pulse"></div>
+        </div>
+
+        <!-- Internship 1 -->
+        <div class="timeline-item left float-item" style="--float-delay: 0.2s;">
+          <div class="timeline-dot"><i class="fa-solid fa-coins"></i></div>
+          <div class="timeline-card glass-panel">
+            <div class="card-accent-top bg-gradient-cyan"></div>
+            <div class="timeline-header">
+              <span class="timeline-duration">July 2025 – March 2026</span>
+              <h3 class="timeline-role">Finance & Accounting Intern</h3>
+              <h4 class="timeline-company"><i class="fa-solid fa-building"></i> ALMIS IBS Pvt. Ltd</h4>
+              <span class="timeline-loc"><i class="fa-solid fa-location-dot"></i> Kannur, Kerala</span>
+            </div>
+            <div class="timeline-body">
+              <ul class="timeline-details">
+                <li>Maintained daily accounting entries including purchase, sales, expense, and journal entries using Tally ERP.</li>
+                <li>Managed bookkeeping activities and maintained accurate financial records and documentation.</li>
+                <li>Assisted in bank reconciliation statements and ledger verification using MS Excel.</li>
+                <li>Supported accounts payable and receivable processes including invoice tracking and payment follow-ups.</li>
+                <li>Assisted in GST filing, statutory compliance, and invoice verification activities.</li>
+                <li>Prepared invoices, vouchers, and financial documents with proper accounting classification.</li>
+                <li>Supported monthly closing activities and financial reporting processes.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Internship 2 -->
+        <div class="timeline-item right float-item" style="--float-delay: 0.4s;">
+          <div class="timeline-dot"><i class="fa-solid fa-cart-shopping"></i></div>
+          <div class="timeline-card glass-panel">
+            <div class="card-accent-top bg-gradient-purple"></div>
+            <div class="timeline-header">
+              <span class="timeline-duration">April 2022 – June 2022</span>
+              <h3 class="timeline-role">Billing & Sales Operations Intern</h3>
+              <h4 class="timeline-company"><i class="fa-solid fa-store"></i> Greens Hypermarket</h4>
+              <span class="timeline-loc"><i class="fa-solid fa-location-dot"></i> Kannur, Kerala</span>
+            </div>
+            <div class="timeline-body">
+              <ul class="timeline-details">
+                <li>Handled billing operations including invoice generation, payment processing, and transaction recording using POS systems.</li>
+                <li>Reconciled daily sales transactions and ensured accurate financial reporting and cash handling procedures.</li>
+                <li>Coordinated with customers and internal teams to resolve billing discrepancies and improve transaction accuracy.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section scroll-reveal" id="education">
+      <div class="section-header">
+        <h2 class="section-title">04 // ACADEMIC ORBITS</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="education-grid">
+        <div class="education-card glass-panel float-item" style="--float-delay: 0.2s;">
+          <div class="edu-glow-bg"></div>
+          <div class="edu-header">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-title-block">
+              <span class="edu-duration">2025 – 2026</span>
+              <h3>Advanced Diploma in Financial Management</h3>
+              <h4>ALMIS Academy</h4>
+            </div>
+          </div>
+          <p class="edu-desc">Comprehensive certification covering advanced managerial accounting, corporate finance operations, tax compliance, and industry standard bookkeeping methods.</p>
+        </div>
+
+        <div class="education-card glass-panel float-item" style="--float-delay: 0.4s;">
+          <div class="edu-glow-bg"></div>
+          <div class="edu-header">
+            <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+            <div class="edu-title-block">
+              <span class="edu-duration">2022 – 2025</span>
+              <h3>Bachelor of Business Administration</h3>
+              <h4>Jamia Hamdard University</h4>
+            </div>
+          </div>
+          <p class="edu-desc">Degree focusing on core business administration principles, marketing strategies, commercial law, organizational behavior, and basic financial frameworks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section scroll-reveal" id="contact">
+      <div class="section-header">
+        <h2 class="section-title">05 // SECURE TRANSMISSIONS</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-container">
+        <!-- Contact Panel -->
+        <div class="contact-methods glass-panel float-item" style="--float-delay: 0.2s;">
+          <h3 class="contact-panel-title">Signal Vector</h3>
+          <p class="contact-panel-desc">Reach out for vacancies, consulting requests, or accounting operations. Channels are fully operational.</p>
+          
+          <div class="contact-links-grid">
+            <a href="mailto:shinadalips33@gmail.com" class="contact-link-card glass-panel">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <span class="contact-lbl">Email Address</span>
+                <span class="contact-val">shinadalips33@gmail.com</span>
+              </div>
+              <div class="contact-action-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </a>
+
+            <a href="tel:+918921766409" class="contact-link-card glass-panel">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-info-text">
+                <span class="contact-lbl">Telephone Node</span>
+                <span class="contact-val">+91 8921766409</span>
+              </div>
+              <div class="contact-action-arrow"><i class="fa-solid fa-phone-flip"></i></div>
+            </a>
+
+            <a href="https://linkedin.com/in/shinadalips" target="_blank" class="contact-link-card glass-panel">
+              <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="contact-info-text">
+                <span class="contact-lbl">LinkedIn Network</span>
+                <span class="contact-val">linkedin.com/in/shinadalips</span>
+              </div>
+              <div class="contact-action-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </a>
+
+            <div class="contact-link-card glass-panel">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-info-text">
+                <span class="contact-lbl">Base Location</span>
+                <span class="contact-val">Kannur, Kerala, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fast Message Terminal -->
+        <div class="message-terminal glass-panel float-item" style="--float-delay: 0.4s;">
+          <h3 class="contact-panel-title">Direct Link</h3>
+          <form id="contactForm" class="terminal-form">
+            <div class="form-row">
+              <div class="input-container">
+                <label for="formName">SENDER NAME</label>
+                <input type="text" id="formName" name="name" required placeholder="Dr. Jane Doe">
+              </div>
+              <div class="input-container">
+                <label for="formEmail">RETURN ADDRESS</label>
+                <input type="email" id="formEmail" name="email" required placeholder="jane.doe@orbit.com">
+              </div>
+            </div>
+            <div class="input-container">
+              <label for="formSubject">TRANSMISSION SUBJECT</label>
+              <input type="text" id="formSubject" name="subject" required placeholder="Audit / Job Inquiry">
+            </div>
+            <div class="input-container">
+              <label for="formMessage">TRANSMISSION PACKET</label>
+              <textarea id="formMessage" name="message" rows="5" required placeholder="Type your secure message packet here..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full-width btn-glow">
+              Send Secure Broadcast <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div id="formFeedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="cosmic-footer">
+    <div class="footer-container">
+      <div class="footer-details">
+        <p>&copy; 2026 SHINAD ALI P.S. All calculations verified.</p>
+        <p class="system-status"><span class="pulse-green"></span> ANTIGRAVITY ENGINE v1.4 // ONLINE</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="cv.pdf" download="Shinad_Ali_PS_CV.pdf">Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
